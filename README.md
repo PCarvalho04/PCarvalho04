@@ -34,6 +34,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas na Cesar School**. Atualme
 
 ### 🌐 Conecte-se comigo
 Linkedin - https://www.linkedin.com/in/pedro-carvalho-429945257/
+
 Email - p.carvalho0413@gmail.com
 ---
 
